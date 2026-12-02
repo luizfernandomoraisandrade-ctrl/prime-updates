@@ -1,5 +1,6 @@
 {
-  "versao": "8.13.0",
-  "url": "https://github.com/luizfernandomoraisandrade-ctrl/prime-updates/releases/download/v8.13.0/PRIME-Setup-8.13.0.exe",
-  "notas": "Chave da API digitada por máquina (campo 🔑 da aba Dossiê), complemento OCR em instalador separado, extração da data de casamento e extração de endereço (matrícula, IPTU, comprovante, IRPF)."
+  "versao": "8.85.0",
+  "url": "https://github.com/luizfernandomoraisandrade-ctrl/prime-updates/releases/download/v8.85.0/PRIME-Setup-8.85.0.exe",
+  "sha256": "d19aafbebb96985e633d060288434e9732b9338999f2c8ae2121612ae4d49dca",
+  "notas": "Versão 8.85.0 — tudo o que ficou pronto desde a 8.61, num instalador só. Novo: aba Fluxo de processos (etapas por banco, lembretes, pendências, mensagens prontas e \"Abrir o grupo\" no WhatsApp do computador); cópia de segurança no fim do Painel (Exportar / Importar dados); bloco \"Conta do escritório\" no Painel para ligar os computadores — vem DESLIGADO, não preencha até o aviso do escritório. Na aba Formulários, o CEP preenche o endereço e o CNPJ traz os dados da empresa (com internet). Corrigido: a simulação do Itaú no modelo novo volta a gerar o informativo; arrastar um arquivo para fora da área de soltar não tira mais a tela do programa. Com a chave, a IA lê documentos de empresa e a naturalidade e o sexo da certidão de nascimento. O botão de atualização confere o instalador antes de abrir. Suas operações e configurações continuam no computador. Depois de instalar, gere a análise de novo nas operações que ainda vão ao banco."
 }
